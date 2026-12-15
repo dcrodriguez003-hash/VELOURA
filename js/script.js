@@ -111,7 +111,7 @@ const productosVELOURA = [
     {
       id: 1,
       nombre: "La Bomba - Carolina Herrera",
-      categoria: "mujer",
+      categoria: "Perfumes para ella",
       image:"img/foto1bomba.jpg",
       etiqueta: "Nuevo",
       descripcion: "Una fragancia floral, dulce y tropical que transmite energía y feminidad. Ideal para quienes buscan un aroma llamativo, alegre y lleno de personalidad.",
@@ -120,7 +120,7 @@ const productosVELOURA = [
     {
       id: 2,
       nombre: "Miss Dior – Dior",
-      categoria: "mujer",
+      categoria: "Perfumes para ella",
       image:"img/foto2dior.jpg",
       etiqueta: "Elegante",
       descripcion: "Un aroma floral y elegante con notas de rosas y flores frescas. Perfecto para una mujer romántica que busca un perfume delicado, sofisticado y femenino.",
@@ -129,7 +129,7 @@ const productosVELOURA = [
     {
       id: 3,
       nombre: "Good Girl – Carolina Herrera",
-      categoria: "mujer",
+      categoria: "Perfumes para ella",
       etiqueta: "Más vendido",
       image:"img/foto3good.jpg",
       descripcion: "Una combinación irresistible de notas dulces, florales y cálidas. Su aroma intenso y sensual es ideal para destacar y dejar una impresión inolvidable.",
@@ -138,7 +138,7 @@ const productosVELOURA = [
     {
       id: 4,
       nombre: "La Vie Est Belle – Lancôme",
-      categoria: "mujer",
+      categoria: "Perfumes para ella",
       etiqueta: "Dulce",
       image:"img/foto4belle.jpg",
       descripcion: "Una fragancia dulce y sofisticada con notas de vainilla, iris y praliné. Transmite alegría, elegancia y feminidad. Ideal para quienes aman los aromas dulces.",
@@ -147,7 +147,7 @@ const productosVELOURA = [
     {
       id: 5,
       nombre: "Libre – Yves Saint Laurent",
-      categoria: "mujer",
+      categoria: "Perfumes para ella",
       etiqueta: "Favorito",
       image:"img/foto5libre.jpg",
       descripcion: "Un aroma floral y ambarado que mezcla lavanda, flor de azahar y vainilla. Una fragancia elegante, atrevida y moderna para mujeres seguras de sí mismas.",
@@ -156,7 +156,7 @@ const productosVELOURA = [
     {
       id: 6,
       nombre: "Eilish – Billie Eilish",
-      categoria: "mujer",
+      categoria: "Perfumes para ella",
       etiqueta: "Dulce y cálido",
       image:"img/foto6billie.jpg",
       descripcion: "Una fragancia cálida y envolvente con notas de vainilla, cacao y almizcle. Perfecta para quienes disfrutan los aromas dulces, cremosos y acogedores.",
@@ -166,7 +166,7 @@ const productosVELOURA = [
   {
       id: 7,
       nombre: "Bleu de Chanel – Chanel",
-      categoria: "hombres",
+      categoria: "Perfumes para él",
       image:"img/foto7bleu.jpg",
       etiqueta: "Elegante",
       descripcion: "Una fragancia elegante y sofisticada con notas cítricas, amaderadas e incienso. Ideal para hombres que buscan un aroma fresco, moderno y distinguido.",
@@ -175,7 +175,7 @@ const productosVELOURA = [
     {
       id: 8,
       nombre: "Le Male – Jean Paul Gaultier",
-      categoria: "hombres",
+      categoria: "Perfumes para él",
       image:"img/foto8male.jpg",
       etiqueta: "Clásico",
       descripcion: "Una mezcla de lavanda, menta y vainilla que crea un aroma dulce, cálido y masculino. Perfecto para quienes buscan destacar con una fragancia clásica.",
@@ -184,7 +184,7 @@ const productosVELOURA = [
     {
       id: 9,
       nombre: "Sauvage – Dior",
-      categoria: "hombres",
+      categoria: "Perfumes para él",
       etiqueta: "Más vendido",
       image:"img/foto9sauvage.jpg",
       descripcion: "Una fragancia fresca e intensa con notas de bergamota y pimienta. Su aroma es atrevido, masculino y versátil, ideal para cualquier ocasión.",
@@ -193,7 +193,7 @@ const productosVELOURA = [
     {
       id: 10,
       nombre: "Eros – Versace",
-      categoria: "hombres",
+      categoria: "Perfumes para él",
       etiqueta: "Favorito",
       image:"img/foto10eros.jpg",
       descripcion: "Un aroma fresco y dulce que combina menta, manzana verde y vainilla. Una fragancia intensa y seductora para hombres seguros de sí mismos.",
@@ -202,7 +202,7 @@ const productosVELOURA = [
     {
       id: 11,
       nombre: "Stronger With You – Giorgio Armani",
-      categoria: "hombres",
+      categoria: "Perfumes para él",
       etiqueta: "Dulce",
       image:"img/foto11stronger.jpg",
       descripcion: "Un aroma cálido y envolvente con notas de vainilla, castaña y especias. Ideal para quienes prefieren fragancias dulces e intensas.",
@@ -211,7 +211,7 @@ const productosVELOURA = [
     {
       id: 12,
       nombre: "Legend Blue – Montblanc",
-      categoria: "hombres",
+      categoria: "Perfumes para él",
       etiqueta: "Versátil",
       image:"img/foto12legend.jpg",
       descripcion: "Una combinación fresca y amaderada con notas aromáticas y elegantes. Perfecta para hombres que buscan un aroma moderno y versátil.",
@@ -221,7 +221,7 @@ const productosVELOURA = [
   {
       id: 13,
       nombre: "Tobacco Vanille – Tom Ford",
-      categoria: "unisex",
+      categoria: "Unisex",
       image:"img/foto13vainilla.jpg",
       etiqueta: "Premium",
       descripcion: "Una fragancia cálida e intensa que combina tabaco, vainilla, cacao y especias. Su aroma dulce y amaderado transmite elegancia y sofisticación.",
@@ -230,7 +230,7 @@ const productosVELOURA = [
     {
       id: 14,
       nombre: "H24 – Hermès",
-      categoria: "unisex",
+      categoria: "Unisex",
       image:"img/foto14hermes.jpg",
       etiqueta: "Fresco",
       descripcion: "Una fragancia fresca, verde y aromática con notas naturales y amaderadas. Moderna y ligera, perfecta para quienes buscan un aroma diferente.",
@@ -239,7 +239,7 @@ const productosVELOURA = [
     {
       id: 15,
       nombre: "CK One  Calvin Klein",
-      categoria: "unisex",
+      categoria: "Unisex",
       etiqueta: "Versátil",
       image:"img/foto15ck.jpg",
       descripcion: "Un aroma fresco y cítrico con notas de limón, té verde y almizcle. Ligero, juvenil y versátil, ideal para usar todos los días.",
@@ -248,7 +248,7 @@ const productosVELOURA = [
     {
       id: 16,
       nombre: "Baccarat Rouge 540 – Maison Francis Kurkdjian",
-      categoria: "unisex",
+      categoria: "Unisex",
       etiqueta: "Exclusivo",
       image:"img/foto16rouge.jpg",
       descripcion: "Un aroma sofisticado y envolvente con notas dulces, ambaradas y amaderadas. Ideal para quienes buscan una fragancia distintiva y elegante.",
@@ -257,7 +257,7 @@ const productosVELOURA = [
     {
       id: 17,
       nombre: "Wood Sage & Sea Salt – Jo Malone",
-      categoria: "unisex",
+      categoria: "Unisex",
       etiqueta: "Natural",
       image:"img/foto17wood.jpg",
       descripcion: "Una fragancia fresca inspirada en la brisa marina, con notas de sal y salvia. Natural, ligera y relajante.",
@@ -266,7 +266,7 @@ const productosVELOURA = [
     {
       id: 18,
       nombre: "Angels' Share – Kilian Paris",
-      categoria: "unisex",
+      categoria: "Unisex",
       etiqueta: "Premium",
       image:"img/foto18angels.jpg",
       descripcion: "Una fragancia cálida y dulce con notas de coñac, canela y vainilla. Elegante y envolvente, perfecta para ocasiones especiales.",
@@ -293,6 +293,12 @@ const cartCheckout = document.getElementById("cart-checkout");
 
 let carrito = [];
 let categoriaActual = "todos";
+const categoriasProducto = {
+  mujer: "Perfumes para ella",
+  hombres: "Perfumes para él",
+  unisex: "Unisex"
+};
+const comprasStorageKey = "veloura-compras";
 
 
 // 1. Renderizar productos según la categoría seleccionada
@@ -303,7 +309,9 @@ function renderizarProductos(categoria) {
   const productosFiltrados =
     categoria === "todos"
       ? productosVELOURA
-      : productosVELOURA.filter((item) => item.categoria === categoria);
+      : productosVELOURA.filter(
+          (item) => item.categoria === categoriasProducto[categoria]
+        );
 
   if (productosFiltrados.length === 0) {
     gridProductos.innerHTML = `<p class="cart-empty">No hay productos disponibles en esta categoría.</p>`;
@@ -569,6 +577,15 @@ if (cartBackdrop) {
   cartBackdrop.addEventListener("click", cerrarCarrito);
 }
 
+document.addEventListener("keydown", (event) => {
+  if (
+    event.key === "Escape" &&
+    cartDrawer &&
+    cartDrawer.classList.contains("is-open")
+  ) {
+    cerrarCarrito();
+  }
+});
 
 if (cartClear) {
   cartClear.addEventListener("click", () => {
@@ -586,7 +603,7 @@ if (cartCheckout) {
 
     if (carrito.length === 0) {
 
-      alert("Tu carrito está vacío. Agrega al menos un perfume.");
+      alert("Tu carrito está vacío. Elige tus perfumes favoritos.");
 
       return;
     }
@@ -596,7 +613,35 @@ if (cartCheckout) {
       0
     );
 
-    alert(`¡Gracias por tu pedido en VELOURA! Total a pagar: $${totalPrecio} MXN`);
+    const compra = {
+      fecha: new Date().toISOString(),
+      productos: carrito.map(({ id, nombre, precio, cantidad }) => ({
+        id,
+        nombre,
+        precio,
+        cantidad
+      })),
+      total: totalPrecio
+    };
+
+    try {
+      const comprasGuardadas = JSON.parse(
+        localStorage.getItem(comprasStorageKey) || "[]"
+      );
+
+      if (!Array.isArray(comprasGuardadas)) {
+        throw new Error("El registro de compras guardado no es válido.");
+      }
+
+      comprasGuardadas.push(compra);
+      localStorage.setItem(comprasStorageKey, JSON.stringify(comprasGuardadas));
+    } catch (error) {
+      console.error("No se pudo registrar la compra:", error);
+      alert("No se pudo registrar la compra. Tu carrito se conservará; inténtalo de nuevo.");
+      return;
+    }
+
+    alert(`¡Compra registrada en VELOURA! Total a pagar: $${totalPrecio} MXN`);
 
     carrito = [];
 
